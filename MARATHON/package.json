@@ -1,0 +1,28 @@
+{
+  "name": "marathon-theme",
+  "displayName": "MARATHON",
+  "description": "High-contrast dark theme with neon green, bright blue, and black backgrounds. Optimized for CSS, SCSS, PHP, and JavaScript.",
+  "version": "1.0.0",
+  "publisher": "marathon",
+  "engines": {
+    "vscode": "*"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "high-contrast",
+    "marathon"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "MARATHON",
+        "uiTheme": "vs-dark",
+        "path": "./themes/marathon-color-theme.json"
+      }
+    ]
+  }
+}
